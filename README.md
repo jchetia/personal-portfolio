@@ -13,4 +13,4 @@ Click the Ultron AI button and use commands such as:
 “Ultron, show contact”
 
 
-Live now: https://jchetia369-hue.github.io/personal-portfolio/
+Live now: https://jchetia.github.io/personal-portfolio/
